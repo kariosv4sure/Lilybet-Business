@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ademuyiwa Elizabeth — Lilybet Business</title>
+  <meta name="description" content="Portfolio of Ademuyiwa Elizabeth - Gift packages, YouTube promotion, logo & banner design, fashion accessories.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Fira+Code:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b0f14;
+      --panel:#0f1520;
+      --text:#eaf2ff;
+      --muted:#9fb0c3;
+      --neon:#37ff8b;
+      --neon2:#4cc9f0;
+      --accent:#00ffa6;
+      --ring: 0 0 24px rgba(55,255,139,.35), 0 0 48px rgba(76,201,240,.15);
+      --radius:22px;
+    }
+    *{box-sizing:border-box}
+    html,body{
+      margin:0;height:100%;
+      background:
+        radial-gradient(1200px 1200px at 10% -10%, #112, transparent),
+        radial-gradient(900px 900px at 110% 10%, #051a1f, transparent),
+        var(--bg);
+      color:var(--text);
+      font-family:Space Grotesk,system-ui,Segoe UI,Roboto,Arial,sans-serif
+    }
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+    .nav{
+      position:sticky;top:0;z-index:10;
+      background:linear-gradient(180deg, rgba(11,15,20,.9), rgba(11,15,20,.6) 60%, transparent);
+      backdrop-filter: blur(6px);
+      border-bottom:1px solid rgba(255,255,255,.06)
+    }
+    .row{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.3px;font-size:18px}
+    .badge{width:12px;height:12px;border-radius:999px;background:conic-gradient(from 120deg, var(--neon), var(--neon2));box-shadow:0 0 18px rgba(55,255,139,.8)}
+    .links a{opacity:.8;padding:8px 10px;border-radius:10px;transition:.2s}
+    .links a:hover{opacity:1;background:rgba(255,255,255,.04)}
+    .hero{padding:100px 0 60px}
+    .grid{display:grid;grid-template-columns:1.3fr 1fr;gap:36px;align-items:center}
+    .card{
+      background:linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.01));
+      border:1px solid rgba(255,255,255,.08);
+      border-radius:var(--radius);
+      padding:36px;
+      box-shadow: var(--ring);
+      position:relative;
+      overflow:hidden;
+    }
+    .glow:before{
+      content:"";position:absolute;inset:-40%;
+      background:
+        radial-gradient(400px 140px at 20% 0%, rgba(55,255,139,.1), transparent 60%),
+        radial-gradient(400px 140px at 80% 20%, rgba(76,201,240,.08), transparent 60%);
+      filter: blur(10px);pointer-events:none
+    }
+    .pill{
+      display:inline-flex;gap:10px;align-items:center;
+      padding:8px 14px;border-radius:999px;
+      background:rgba(55,255,139,.09);
+      border:1px solid rgba(55,255,139,.35);
+      font-family:"Fira Code",monospace;
+      font-size:13px
+    }
+    h1{font-size:clamp(32px,5vw,54px);line-height:1.1;margin:20px 0 12px}
+    .type{color:var(--neon);text-shadow:0 0 18px rgba(55,255,139,.5)}
+    p.lead{color:var(--muted);font-size:clamp(16px,2vw,19px);margin:10px 0 28px;line-height:1.6}
+    .cta{display:flex;flex-wrap:wrap;gap:14px}
+    .btn{
+      padding:12px 18px;border-radius:14px;
+      border:1px solid rgba(255,255,255,.12);
+      background:#0d131c;cursor:pointer;
+      font-weight:600;transition:.25s;
+    }
+    .btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(0,0,0,.35), inset 0 0 30px rgba(55,255,139,.08)}
+    .btn.primary{border-color:rgba(55,255,139,.6);background:linear-gradient(90deg, rgba(55,255,139,.18), rgba(76,201,240,.16))}
+    .section-header{
+      font-size:28px;
+      margin:60px 0 20px;
+      color:var(--neon2);
+      text-align:center;
+      text-shadow:0 0 12px rgba(76,201,240,.3);
+    }
+    pre{
+      margin:0;background:#0a0f16;
+      border:1px solid rgba(255,255,255,.08);
+      border-radius:16px;padding:18px;
+      font-family:"Fira Code",monospace;
+      font-size:14px;color:#eaf2ff;
+      overflow:auto;max-height:360px
+    }
+    .kw{color:#4cc9f0}.tag{color:#37ff8b}.str{color:#ffb86b}.attr{color:#c3f}
+    .tray{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;margin-top:20px}
+    .tile{
+      background:linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.01));
+      border:1px solid rgba(255,255,255,.08);
+      border-radius:18px;padding:22px;
+      transition:.25s;
+    }
+    .tile:hover{transform:translateY(-4px);border-color:rgba(55,255,139,.5)}
+    .tile h3{margin:6px 0 10px;font-size:20px}
+    .tile p{margin:0;color:var(--muted);font-size:15px;line-height:1.5}
+    footer{margin:60px 0 30px;color:#9fb0c3;font-size:14px;text-align:center}
+    footer a{color:var(--neon)}
+    @media (max-width: 900px){
+      .grid{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="nav">
+    <div class="wrap row">
+      <div class="brand"><span class="badge"></span> Ademuyiwa Elizabeth</div>
+      <nav class="links">
+        <a href="#services">Services</a>
+        <a href="#projects">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main class="wrap hero">
+    <div class="grid">
+      <section class="card glow">
+        <span class="pill">🎁 Gifts • YouTube Promotion • Logos & Banners • Fashion Accessories</span>
+        <h1>Hello, I’m <span class="type" id="type"></span></h1>
+        <p class="lead">
+          I create curated gift packages, design logos & banners, promote YouTube channels, 
+          and sell trendy fashion accessories for males and females.
+        </p>
+        <div class="cta">
+          <a class="btn primary" href="mailto:Ademuyiwae35@gmail.com">📩 Email Me</a>
+          <a class="btn" href="tel:+2347053628791">📞 Call Me</a>
+          <a class="btn" href="https://wa.me/2347053628791" target="_blank">💬 WhatsApp</a>
+        </div>
+      </section>
+
+      <aside class="card">
+        <pre aria-label="sample code"><code>
+<span class="tag">&lt;lilybet</span> <span class="attr">business</span>=<span class="str">"Ademuyiwa Elizabeth"</span><span class="tag">&gt;</span>
+  <span class="tag">&lt;services&gt;</span>Gifts, YouTube Promotion, Logo & Banner Design, Fashion Accessories<span class="tag">&lt;/services&gt;</span>
+  <span class="tag">&lt;contact&gt;</span>Ademuyiwae35@gmail.com | +2347053628791<span class="tag">&lt;/contact&gt;</span>
+<span class="tag">&lt;/lilybet&gt;</span>
+        </code></pre>
+      </aside>
+    </div>
+
+    <!-- Services -->
+    <h2 id="services" class="section-header">⚡ Services</h2>
+    <section class="tray">
+      <div class="tile"><h3>🎁 Gift Packages</h3><p>Curated gifts for all occasions, personalized for your needs.</p></div>
+      <div class="tile"><h3>📺 YouTube Promotion</h3><p>Grow your channel with effective promotion strategies.</p></div>
+      <div class="tile"><h3>🎨 Logo & Banner Design</h3><p>Professional branding materials to make your business stand out.</p></div>
+      <div class="tile"><h3>👗 Fashion Accessories</h3><p>Trendy items for both males and females, perfect for style enthusiasts.</p></div>
+    </section>
+
+    <!-- Portfolio -->
+    <h2 id="projects" class="section-header">🚀 Portfolio</h2>
+    <section class="tray">
+      <div class="tile">
+        <h3>🎁 Sample Gift Package</h3>
+        <p>Example of a curated gift set for birthdays and special occasions.</p>
+      </div>
+      <div class="tile">
+        <h3>🎨 Logo Design Example</h3>
+        <p>Custom logos and banners for clients' businesses and channels.</p>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <h2 id="contact" class="section-header">📬 Contact</h2>
+    <section class="tray">
+      <div class="tile"><h3>📧 Email</h3><p><a href="mailto:Ademuyiwae35@gmail.com">Ademuyiwae35@gmail.com</a></p></div>
+      <div class="tile"><h3>📞 Phone</h3><p><a href="tel:+2347053628791">+234 705 362 8791</a></p></div>
+      <div class="tile"><h3>💬 WhatsApp</h3><p><a href="https://wa.me/2347053628791" target="_blank">Chat on WhatsApp</a></p></div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Lilybet Business | Designed by Ademuyiwa Elizabeth
+  </footer>
+
+  <script>
+    // typewriter
+    const words = ["Ademuyiwa Elizabeth", "A Gift & Promo Expert", "A Logo & Banner Designer", "A Fashion Accessories Seller"];
+    const el = document.getElementById("type");
+    let i=0, j=0, del=false;
+    function tick(){
+      const w = words[i % words.length];
+      if(!del){ j++; } else { j--; }
+      el.textContent = w.slice(0,j);
+      if(!del && j === w.length){ del = true; setTimeout(tick, 1200); return; }
+      if(del && j === 0){ del = false; i++; }
+      setTimeout(tick, del ? 55 : 75);
+    }
+    tick();
+  </script>
+</body>
+</html>
